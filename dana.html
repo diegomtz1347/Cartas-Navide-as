@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4EBDD">
+<title>Una carta para Dana</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<section class="scene">
+<div class="corner">✧</div>
+<div id="welcome">
+<div class="eyebrow">Una pequeña sorpresa de Navidad</div>
+<h1>Hola, Dana<span style="color:var(--gold)">.</span></h1>
+<p class="intro">No te acostumbres, que estos detalles no salen todos los días…</p>
+<div class="small-note">Con cariño, para ti con down</div><div class="continue-hint">Toca la pantalla para continuar ✧</div>
+</div>
+
+<div id="envelopeStage" class="envelope-stage hidden">
+<div class="eyebrow">Una carta especial</div>
+<p class="instruction">Por una vez voy a dejar de decir tonterías y escribir algo bonito…<span></span></p>
+<div id="envelopeWrap" class="envelope-wrap" role="button" tabindex="0" aria-label="Abrir sobre">
+  <div class="envelope">
+    <div class="flap"></div>
+    <div class="envelope-label">Para Chiri</div>
+    <div class="seal">✦</div>
+  </div>
+  <article id="letter" class="letter" aria-hidden="true">
+    <div class="letter-inner">
+      <div class="photo-frame">
+        <img src="assets/dana.jpeg" alt="Fotografía con Dana" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder" style="display:none">Coloca aquí tu fotografía</div>
+      </div>
+      <div class="eyebrow">Con mucho cariño</div>
+      <h2>Para Dana</h2>
+      <p>Eyy cara de cola felis facking nigga madafaka nabida del veinte veintisix, que te la pases muuy bien despues de tanto jale con santa bro, porque que creesss, hoy despues de sepa cuanto va que no te digo algo con cariño o asi jajaja pero quiero decirte que realmente me da muchisimo gusto volver hablar contigo y tirarte hate y todo eso nuevamente después de mucho tiempo.
+
+Aunque realmente cambiamos demasiado en general sigo agradecido con poder contar contigo nuevamente, que sepas que te tengo un cariño desde aquellos añotes cuando te encontré vageando por las calles, aprecio demasiado el poder confiar en ti y volver a tener momentos de risas y de diversionn, aunque a veces quiera sapearte o algo.
+
+Recuerdo mucho que eramos inseparables en algún momento y quizas no todo vuelve a ser lo mismo pero espero poder seguir compartiendo mas experiencias contigo bro, que nadie encienda tu brillo!, nunca cambies chiri, eres muy buena persona de corazón, aunque te hagan kk de veez en cuando nunca olvides ni dejes de hacer lo que te define, eres muy buena amiga. 
+
+Te agradezco mucho tu amistad y apoyo siempre, me alegra saber que puedo seguir contando contigoo popo de pájaro.
+
+Con cariño y un sape,
+Diego.</p>
+      <button id="closeLetter" class="close-btn" type="button">Guardar mi carta ✧</button>
+    </div>
+  </article>
+</div>
+<div class="tap-hint">Presiona cualquier parte del sobre para abrirlo</div>
+</div>
+
+<div id="final" class="final hidden">
+<div class="eyebrow">Con artisimo cariño bro</div>
+<h1>¡Feliz<br>Navidad!</h1>
+<div class="ornament">✧ ✦ ✧</div>
+<p>Ojalá la vida te sorprenda con muchas cosas buenas</p>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

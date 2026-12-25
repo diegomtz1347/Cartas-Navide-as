@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4EBDD">
+<title>Una carta para Abigail</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<section class="scene">
+<div class="corner">✧</div>
+<div id="welcome">
+<div class="eyebrow">Una pequeña sorpresa de Navidad</div>
+<h1>Hola, Abigail<span style="color:var(--gold)">.</span></h1>
+<p class="intro">Si, soy yo escribiendo algo bonito. No, no estoy enfermo….</p>
+<div class="small-note">Con cariño, para ti chucky</div><div class="continue-hint">Toca la pantalla para continuar ✧</div>
+</div>
+
+<div id="envelopeStage" class="envelope-stage hidden">
+<div class="eyebrow">Una carta especial</div>
+<p class="instruction">Mira nada más, hasta carta te tocó. Valora el esfuerzo JAJA…<span></span></p>
+<div id="envelopeWrap" class="envelope-wrap" role="button" tabindex="0" aria-label="Abrir sobre">
+  <div class="envelope">
+    <div class="flap"></div>
+    <div class="envelope-label">Para Abibot</div>
+    <div class="seal">✦</div>
+  </div>
+  <article id="letter" class="letter" aria-hidden="true">
+    <div class="letter-inner">
+      <div class="photo-frame">
+        <img src="assets/abichu.jpeg" alt="Fotografía con Abigail" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder" style="display:none"></div>
+      </div>
+      <div class="eyebrow">Con mucho cariño</div>
+      <h2>Para Abigail</h2>
+      <p>Popeadaa espero ésta navidad te la pases muy bien, yo sé que ya no soy mucho de hacer cartas o mensajes jajaja pero quiero agradecerte enormemente tu compañia estos años, darte las gracias por toodo el apoyo que me has brindado y por muchos momentos de risotas y moments juntos, aunque a veces no supieramos que hacer jajaja pero de igual manera cualquier momento fue bueno.
+
+Sinceramente has sido una gran persona y amiga conmigo, y quizás no soy lo mas cariñoso en persona como tú sabrás pero espero aunque sea en este mensaje desearte lo mejor esta nabida y éste nuevo año que viene, agradezco mucho tu amistad, admiro mucho tu alegría y positivismo.
+
+Espero nunca pierdas esa esencia tan tuya y que la vida te devuelva todo lo bonito que das. Agradezco a la vida poder seguir contando contigo.
+
+Te quiere,
+Diego.</p>
+      <button id="closeLetter" class="close-btn" type="button">Guardar mi carta ✧</button>
+    </div>
+  </article>
+</div>
+<div class="tap-hint">Presiona cualquier parte del sobre para abrirlo</div>
+</div>
+
+<div id="final" class="final hidden">
+<div class="eyebrow">Os te quiero mucho joder tia</div>
+<h1>¡Feliz<br>Navidad!</h1>
+<div class="ornament">✧ ✦ ✧</div>
+<p>Te deseo lo mejor, hoy, mañana y en todo lo que venga</p>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

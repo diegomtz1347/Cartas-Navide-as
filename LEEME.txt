@@ -1,0 +1,32 @@
+# Cartas navideñas
+
+## Archivos
+- `abigail.html`: carta de Abigail
+- `dana.html`: carta de Dana
+- `fabiola.html`: carta de Fabiola
+- `styles.css` y `script.js`: diseño y animaciones compartidas
+- `assets/`: aquí van las fotografías
+
+## Añadir las fotografías
+Copia tus imágenes dentro de `assets/` y nómbralas exactamente:
+- `abigail.jpg`
+- `dana.jpg`
+- `fabiola.jpg`
+
+Si tus fotos son PNG, conviértelas a JPG o cambia la extensión en el atributo `src` de cada HTML.
+
+## Probar
+Abre cualquiera de los archivos HTML en tu navegador. Para probar los enlaces QR, primero publica la carpeta en GitHub Pages.
+
+## Publicar con GitHub Pages
+1. Crea un repositorio nuevo en GitHub.
+2. Sube todos los archivos y la carpeta `assets`.
+3. En Settings > Pages, selecciona Deploy from a branch, rama `main`, carpeta `/ (root)`.
+4. Guarda y espera a que GitHub Pages publique el sitio.
+5. Tus enlaces serán similares a:
+   - `https://TU-USUARIO.github.io/TU-REPOSITORIO/abigail.html`
+   - `https://TU-USUARIO.github.io/TU-REPOSITORIO/dana.html`
+   - `https://TU-USUARIO.github.io/TU-REPOSITORIO/fabiola.html`
+6. Genera un QR distinto para cada enlace.
+
+Las fuentes tipográficas se cargan desde Google Fonts, así que el dispositivo necesitará conexión a internet para mostrarlas. El resto del sitio funciona de forma estática.

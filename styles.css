@@ -1,0 +1,63 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600&display=swap');
+
+:root{
+  --ivory:#F4EBDD; --champagne:#D7C2A0; --gold:#A88750;
+  --wine:#762E36; --coffee:#382629; --paper:#FBF7EF;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:var(--ivory);color:var(--coffee)}
+body{
+  font-family:Montserrat, sans-serif;
+  background:
+    radial-gradient(circle at 15% 12%,rgba(168,135,80,.13),transparent 26%),
+    radial-gradient(circle at 88% 82%,rgba(118,46,54,.09),transparent 28%),
+    var(--ivory);
+  overflow-x:hidden;
+}
+body:before{
+  content:"";position:fixed;inset:0;pointer-events:none;opacity:.18;
+  background-image:radial-gradient(var(--gold) .65px,transparent .65px);
+  background-size:19px 19px;
+}
+main{position:relative;z-index:1;min-height:100svh;display:grid;place-items:center;padding:28px 16px}
+.scene{width:min(100%,470px);min-height:min(790px,calc(100svh - 40px));display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}
+.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+h1,h2,.script{font-family:"Cormorant Garamond",serif}
+h1{font-size:clamp(38px,10vw,58px);font-weight:500;line-height:1.02;margin:0;color:var(--wine)}
+.intro{font-family:"Cormorant Garamond",serif;font-size:21px;line-height:1.45;max-width:330px;margin:18px auto 0}
+.small-note{font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:#927D61;margin-top:30px}\n#welcome{cursor:pointer;user-select:none;-webkit-tap-highlight-color:transparent}\n.continue-hint{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#947D5C;margin-top:34px;animation:softPulse 1.8s ease-in-out infinite}\n@keyframes softPulse{0%,100%{opacity:.55}50%{opacity:1}}
+.fade-out{animation:fadeOut .85s ease forwards}
+.fade-in{animation:fadeIn .9s ease both}
+@keyframes fadeOut{to{opacity:0;transform:translateY(-12px);visibility:hidden}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+.hidden{display:none!important}
+.envelope-stage{width:100%;display:flex;flex-direction:column;align-items:center}
+.instruction{font-family:"Cormorant Garamond",serif;font-size:25px;line-height:1.15;max-width:340px;margin:0 auto 36px;color:var(--wine)}
+.instruction span{display:block;font-size:17px;color:#8C7658;margin-top:9px;font-style:italic}
+.envelope-wrap{width:min(88vw,370px);height:245px;position:relative;perspective:1000px;cursor:pointer;filter:drop-shadow(0 18px 20px rgba(56,38,41,.16));outline:none}
+.envelope{position:absolute;inset:0;background:linear-gradient(145deg,#fffaf1,#e9dcc8);border:1px solid #cbb48e;border-radius:5px;overflow:visible}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(32deg,transparent 49.5%,rgba(168,135,80,.28) 50%,transparent 50.5%),linear-gradient(-32deg,transparent 49.5%,rgba(168,135,80,.28) 50%,transparent 50.5%);z-index:2;pointer-events:none}
+.flap{position:absolute;left:0;top:0;width:100%;height:58%;background:linear-gradient(150deg,#f8efe0,#e4d2b8);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform 1s ease;z-index:4;border-top:1px solid #c7ad83}
+.seal{position:absolute;z-index:5;left:50%;top:53%;transform:translate(-50%,-50%);width:61px;height:61px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#b9945c,#8e6839 72%);border:2px solid #e6d2aa;color:#fff5dc;font-size:25px;box-shadow:0 3px 8px #6b4c3244;transition:opacity .35s,transform .35s}
+.envelope-label{position:absolute;z-index:3;bottom:25px;left:0;right:0;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:23px;color:#92764b}
+.envelope-wrap:hover .seal{transform:translate(-50%,-50%) scale(1.06)}
+.envelope-wrap.open .flap{transform:rotateX(180deg);z-index:1}
+.envelope-wrap.open .seal{opacity:0;transform:translate(-50%,-50%) scale(.5)}
+.envelope-wrap.open .envelope-label{opacity:0}
+.tap-hint{font-size:10px;letter-spacing:.17em;text-transform:uppercase;color:#947D5C;margin-top:25px}
+.letter{position:fixed;z-index:20;left:50%;top:50%;width:min(91vw,430px);height:0;overflow:hidden;background:var(--paper);border:1px solid #d8c5a4;box-shadow:0 18px 48px rgba(56,38,41,.28);transition:height 1s cubic-bezier(.2,.75,.25,1),transform 1s cubic-bezier(.2,.75,.25,1),opacity .45s ease;transform:translate(-50%,-42%) scale(.94);opacity:0;border-radius:4px}
+.envelope-wrap.open .letter{height:min(76svh,680px);transform:translate(-50%,-50%) scale(1);opacity:1;overflow-y:auto;overscroll-behavior:contain}
+.letter-inner{padding:clamp(22px,5vw,34px) clamp(20px,5vw,32px) 30px}
+.photo-frame{background:white;padding:9px 9px 24px;box-shadow:0 4px 13px #38262920;transform:rotate(-2deg);width:min(78%,270px);margin:0 auto 25px}
+.photo-frame img{display:block;width:100%;height:clamp(190px,29vh,250px);object-fit:cover;background:#e9dfd0}
+.photo-placeholder{height:clamp(190px,29vh,250px);display:grid;place-items:center;color:#8e7b61;font:italic 16px "Cormorant Garamond",serif;background:linear-gradient(135deg,#eee4d5,#f9f5ed)}
+.letter h2{font-size:31px;font-weight:500;color:var(--wine);margin:10px 0}
+.letter p{font:clamp(18px,4.6vw,20px)/1.65 "Cormorant Garamond",serif;text-align:left;white-space:pre-line;margin:0;color:#55443e}\n.letter .eyebrow{margin-top:8px;margin-bottom:8px}\n.letter h2{margin:8px 0 16px}
+.close-btn,.again-btn{border:1px solid var(--gold);background:transparent;color:var(--wine);padding:12px 19px;letter-spacing:.12em;text-transform:uppercase;font:10px Montserrat,sans-serif;margin-top:22px;cursor:pointer;transition:.25s}
+.close-btn:hover,.again-btn:hover{background:var(--wine);color:var(--ivory);border-color:var(--wine)}
+.final h1{font-size:clamp(46px,12vw,68px)}
+.final .ornament{color:var(--gold);font-size:27px;letter-spacing:.5em;margin:25px 0}
+.final p{font:italic 22px "Cormorant Garamond",serif;color:#806b50}
+.corner{position:absolute;top:20px;right:15px;color:var(--gold);font-size:20px;opacity:.65}
+@media(max-height:700px){.scene{min-height:650px}.envelope-wrap{transform:scale(.88);margin:-10px 0}.envelope-wrap.open .letter{height:78svh}}\n@media(min-width:600px){.letter-inner{padding:34px 38px 36px}.letter p{font-size:21px}}

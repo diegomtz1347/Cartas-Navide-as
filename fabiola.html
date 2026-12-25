@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#F4EBDD">
+<title>Una carta para Fabiola</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<section class="scene">
+<div class="corner">✧</div>
+<div id="welcome">
+<div class="eyebrow">Una pequeña sorpresa de Navidad</div>
+<h1>Hola, Fabiola<span style="color:var(--gold)">.</span></h1>
+<p class="intro">No es mucho, pero está hecho con cariño, tampoco pidas tanto JAJA…</p>
+<div class="small-note">Con cariñooo</div><div class="continue-hint">Toca la pantalla para continuar ✧</div>
+</div>
+
+<div id="envelopeStage" class="envelope-stage hidden">
+<div class="eyebrow">Una carta especial</div>
+<p class="instruction">Prometo que no es una cadena ni te voy a pedir dinero, abre…<span></span></p>
+<div id="envelopeWrap" class="envelope-wrap" role="button" tabindex="0" aria-label="Abrir sobre">
+  <div class="envelope">
+    <div class="flap"></div>
+    <div class="envelope-label">Para Fabioladogs</div>
+    <div class="seal">✦</div>
+  </div>
+  <article id="letter" class="letter" aria-hidden="true">
+    <div class="letter-inner">
+      <div class="photo-frame">
+        <img src="assets/fabs.jpeg" alt="Fotografía con Fabiola" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'">
+        <div class="photo-placeholder" style="display:none">Coloca aquí tu fotografía</div>
+      </div>
+      <div class="eyebrow">Con mucho cariño</div>
+      <h2>Para Fabi</h2>
+      <p>Jeluoou fabioladogs, espero te la hayas pasado muy bien esta nabida con toda tu familia, yo see que no soy de lo maass cariñoso jajaja o literalmente nada, pero para eso me gustaría agradecerte en esta super carta por tu linda amistaadd, por apoyarme en mis momentukis de caos.
+
+Te doy las gracias no solo a ti si no tambien a tu familia por siempre recibirnos con bien cada vez que vamos e invadimos, aprecio mucho esos pequeños detalles de ti y toda tu familia.
+
+Espero y me daria gusto poder seguir contando contigo, sinceramente tanto tú como las otras dos popeadas son importantes en mi vida y agradezco mucho tenerlas, sigue siendo la misma persona de siempree, que nunca te falten motivos para sonreir y que la vida te regale muchisimas oportunidades y momentos felices.
+
+Gracias por ser una de las personas en las cual poder confiarr, te quiero amiguisima.
+
+Atte: Diego</p>
+      <button id="closeLetter" class="close-btn" type="button">Guardar mi carta ✧</button>
+    </div>
+  </article>
+</div>
+<div class="tap-hint">Presiona cualquier parte del sobre para abrirlo</div>
+</div>
+
+<div id="final" class="final hidden">
+<div class="eyebrow">Tekueme</div>
+<h1>¡Feliz<br>Navidad!</h1>
+<div class="ornament">✧ ✦ ✧</div>
+<p>Sigue brillando a tu manera y haciendo las cosas tan tuyas</p>
+</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
